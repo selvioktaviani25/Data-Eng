@@ -1,5 +1,5 @@
 # Object file
 *.o
-
+secret
 # Ada Library Information
 *.ali
